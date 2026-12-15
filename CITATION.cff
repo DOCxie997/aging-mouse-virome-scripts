@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Annotation scripts for the ageing mouse gut virome study"
+type: software
+authors:
+  - family-names: Xie
+    given-names: Qiuyuan
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/DOCxie997/aging-mouse-virome-scripts"
+url: "https://doi.org/10.5281/zenodo.25228261"
+keywords:
+  - gut virome
+  - metagenomics
+  - annotation scripts
+  - mouse ageing
